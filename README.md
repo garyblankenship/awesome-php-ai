@@ -144,6 +144,7 @@ Client libraries and provider integrations.
 | [fabric-pattern](https://github.com/php-llm/fabric-pattern) | Slim PHP wrapper for Daniel Miessler's fabric pattern. |
 | [fireworksai-adapter](https://github.com/modelflow-ai/fireworksai-adapter) | Adapter for open-source models hosted by fireworks.ai. |
 | [php-llm-json-adapter](https://github.com/takaaki-mizuno/php-llm-json-adapter) | JSON output adapter for LLMs that lack native function calling. |
+| [ctxflow/otel](https://github.com/ctxflow-sh/ctxflow-php-otel) | OpenTelemetry distribution that records agent turns, tool calls and the documents and versions an agent retrieved, with instrumentation for openai-php, Neuron AI, LLPhant and Laravel Prism. |
 
 ---
 
